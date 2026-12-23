@@ -29,6 +29,10 @@ SampleVideosForDetection/
 # Weights
 *.pt
 
+# YOLOv7 checkpoints stored with Git LFS
+!experiments/yolov7/train_yolov7/weights/best.pt
+!experiments/yolov7/train_yolov7x_final/weights/best.pt
+
 # Custom-trained production and benchmark weights (<100MB)
 !experiments/yolov5/train_yolov5s_v1/weights/best.pt
 !experiments/yolov5/train_yolov5m/weights/best.pt

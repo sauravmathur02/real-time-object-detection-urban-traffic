@@ -1,0 +1,2 @@
+experiments/yolov7/train_yolov7/weights/best.pt filter=lfs diff=lfs merge=lfs -text
+experiments/yolov7/train_yolov7x_final/weights/best.pt filter=lfs diff=lfs merge=lfs -text

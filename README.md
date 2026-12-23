@@ -56,7 +56,7 @@ pip install -r requirements.txt
 ```
 
 2. **Local Environment Constraints:**
-Keep datasets, training runs, videos, and `.pt` weights local. They are intentionally excluded from git via `.gitignore`.
+Keep datasets, videos, and additional training runs local. Selected model weights are included in the repository. The YOLOv7 and YOLOv7x checkpoints use [Git LFS](https://git-lfs.com/). After installing Git LFS, run `git lfs install` and `git lfs pull` from the repository root to download them.
 
 3. **Verify dataset manifests:**
 The repository tracks the YAML schemas used during training without committing large data:
